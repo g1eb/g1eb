@@ -1,13 +1,23 @@
 ## Hi there, I'm Gleb! 👋
-### 🧑‍💻 Senior Research Engineer & Data Science Instructor 👨‍🏫
+
+### 🧑‍💻 Senior Research Engineer and Data Science Instructor 👨‍🏫
+
+---
 
 ### ✨ About Me
-- 🔭 I’m currently working in Data Science
+- 🔭 I am currently teaching in Data Science
 - 💬 Ask me about Data Visualizations
 - 📫 How to reach me: mail@g1eb.com
-- ⚡ Fun fact: ChatGPT generated this
 
-## 🛠️ Technologies & Tools
+---
+
+### 🏗️ Work in progress
+- [psych.cat](https://psych.cat)
+- [teach.cat](https://teach.cat)
+
+---
+
+## 🛠️ Technologies and Tools
 ![R](https://img.shields.io/badge/Code-R-informational?style=flat&logo=r&logoColor=white&color=276DC3)
 ![Python](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=3776AB)
 ![JavaScript](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=F7DF1E)

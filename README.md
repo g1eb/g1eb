@@ -13,7 +13,7 @@
 
 ### 🏗️ Work in progress
 - [psych.cat](https://psych.cat)
-- [teach.cat](https://teach.cat)
+- [wikitown.info](https://wikitown.info)
 
 ---
 

@@ -14,6 +14,7 @@
 ### 🏗️ Work in progress
 - [psych.cat](https://psych.cat)
 - [wikitown.info](https://wikitown.info)
+- [new-page.me](https://new-page.me)
 - [zen-garden.app](https://zen-garden.app)
 
 ---

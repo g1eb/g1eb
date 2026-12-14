@@ -15,6 +15,7 @@
 - [psych.cat](https://psych.cat)
 - [wikitown.info](https://wikitown.info)
 - [new-page.me](https://new-page.me)
+- [picstract.com](https://picstract.com)
 - [zen-garden.app](https://zen-garden.app)
 
 ---
